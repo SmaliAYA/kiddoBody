@@ -1,0 +1,24 @@
+{
+  "name": "kiddobody-3d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "KiddoBody 3D – Mon corps, mes découvertes ! Labo d’anatomie 3D low poly pour enfants de 5 à 8 ans (Three.js + Vite).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/three-usage.mjs --check && node scripts/smoke.mjs && node scripts/ui-smoke.mjs && node scripts/activities-smoke.mjs && node scripts/game-flow-smoke.mjs",
+    "check:three": "node scripts/three-usage.mjs --check",
+    "report:three": "node scripts/three-usage.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.1.0",
+    "@fontsource/nunito": "^5.1.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "jsdom": "^30.1.3",
+    "vite": "^6.3.0"
+  }
+}
